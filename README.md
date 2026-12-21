@@ -1,1 +1,9 @@
-# stepik-lockfree-set
+# Lock-Free Set (задание 9.4)
+
+Реализация неблокирующего множества `SetImpl` на Java 17 (интерфейс `set.Set`) с тестами корректности и линеаризуемости на базе `kotlinx-lincheck`.
+
+## Запуск тестов
+
+```bash
+mvn test
+```
